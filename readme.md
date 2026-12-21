@@ -1,5 +1,7 @@
 # Dynamic Sparse Bandit-Attention (DSBA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25490871.svg)](https://doi.org/10.5281/zenodo.25490871)
+
 Bu proje, Transformer mimarisindeki self-attention mekanizmasını Online Bandit algoritmalarıyla optimize etmeyi amaçlayan DSBA framework'ünün PyTorch implementasyonudur.
 
 ## Kurulum
