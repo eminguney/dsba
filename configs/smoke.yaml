@@ -1,0 +1,17 @@
+# Hızlı duman testi: sentetik veri, birkaç yüz adım
+data:
+  task: synthetic
+  max_len: 512
+  n_train: 512
+  n_val: 128
+  num_workers: 0
+model:
+  bandit:
+    warmup_steps: 10
+train:
+  batch_size: 16
+  max_steps: 60
+  warmup_steps: 10
+  log_every: 10
+  eval_every: 30
+  ckpt_every: 20

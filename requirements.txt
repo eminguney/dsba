@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+matplotlib
+seaborn
+omegaconf
+hydra-core
+tqdm
+pytest
+# veri_indir.py icin (istege bagli):
+datasets
+transformers
+requests

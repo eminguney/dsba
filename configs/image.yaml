@@ -1,0 +1,2 @@
+data: {task: image}
+train: {batch_size: 64, max_steps: 30000}

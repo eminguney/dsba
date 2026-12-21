@@ -1,0 +1,10 @@
+defaults:
+  - model: dsba_lra
+  - task: lra_listops
+  - _self_
+
+training:
+  batch_size: 1     # 4GB VRAM için ideal (Embed 64 iken 16 bile olabilir ama 8 garanti)
+  lr: 0.001         # Model küçüldüğü için learning rate'i biraz artırdık (Daha hızlı öğrensin)
+  epochs: 20        # 20 epochta pattern'i görürüz
+  device: "cuda"

@@ -1,0 +1,6 @@
+Özet
+Komut satırına (CMD) 
+set PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb
+
+Komutu tekrar çalıştırın: 
+python scripts/train_lra.py

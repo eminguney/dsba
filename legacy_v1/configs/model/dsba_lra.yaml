@@ -1,0 +1,9 @@
+name: dsba
+embed_dim: 64       # 512 yerine 64 (4GB VRAM için şart)
+num_heads: 2        # 8 yerine 2
+num_layers: 2       # 6 yerine 2 (Hız için)
+sparsity_k: 16      # Sparsity'yi de oranla düşürün
+bandit:
+  warmup_steps: 50
+  exploration_beta: 0.1
+  forgetting_gamma: 0.99

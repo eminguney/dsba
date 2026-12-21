@@ -1,0 +1,4 @@
+# Makale Tablo 2: 6 katman, 8 baş, 512 boyut, ~3K bağlam (3072 = 48 blok)
+data: {task: wikitext, max_len: 3072, num_workers: 2}
+model: {embed_dim: 512, num_heads: 8, num_layers: 6, topk_blocks: 8}
+train: {batch_size: 8, lr: 3.0e-4, max_steps: 20000, warmup_steps: 2000, eval_every: 5000, eval_batches: 200, grad_accum: 4}

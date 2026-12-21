@@ -1,0 +1,2 @@
+data: {task: listops, max_len: 2048}
+train: {batch_size: 32, max_steps: 20000}

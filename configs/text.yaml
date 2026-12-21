@@ -1,0 +1,2 @@
+data: {task: text, max_len: 4096}
+train: {batch_size: 32, max_steps: 20000}

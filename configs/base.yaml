@@ -1,0 +1,54 @@
+# Tüm görevler için ortak varsayılanlar. Görev dosyaları bunun üzerine yazar.
+# Adil karşılaştırma: tüm yöntemler aynı gövdeyi (katman/boyut/baş) ve aynı eğitim ayarını kullanır;
+# yalnız model.pattern değişir.
+out_root: /arf/scratch/<kullanici>/dsba_runs
+run_name: null
+
+data:
+  task: listops
+  max_len: null          # null = görevin varsayılanı
+  num_workers: 4
+
+model:
+  embed_dim: 128
+  num_heads: 4
+  num_layers: 4
+  ff_mult: 4
+  dropout: 0.1
+  pattern: bandit        # bandit | random | local | strided | full | reformer | routing
+  features: full         # full | semantic | positional  (bandit bağlamı)
+  block_size: 64         # bandit 64'lük token blokları arasından seçim yapar
+  topk_blocks: 4         # her sorgu bloğu için seçilen anahtar blok sayısı
+  always_local: true     # kendi (köşegen) bloğu her zaman dahil (makaledeki E_fix)
+  stride: null           # strided için adım (null = n / k)
+  bandit:
+    alpha: 1.0           # keşif katsayısı beta_0 (makale: 1.0)
+    alpha_decay: 0.999   # beta azalma oranı (makale: 0.999)
+    alpha_min: 0.05
+    gamma: 0.99          # unutma faktörü (makale: 0.99)
+    gamma_mode: fixed    # fixed | adaptive  (adaptive: gamma_t = exp(-eta ||c̄_t - c̄_{t-1}||))
+    eta: 1.0
+    gamma_min: 0.9
+    lambda: 1.0          # ridge düzenlileştirme
+    warmup_steps: 50     # ilk 50 güncelleme rastgele blok seçimi (soğuk başlangıç)
+
+train:
+  seed: 42
+  deterministic: true
+  device: cuda
+  amp: fp16              # V100/P100: fp16
+  batch_size: 32
+  lr: 5.0e-4
+  weight_decay: 0.01
+  warmup_steps: 1000
+  epochs: 20
+  max_steps: null
+  grad_clip: 1.0
+  log_every: 100
+  eval_every: 2000
+  eval_batches: null
+  ckpt_every: 1000
+  probe_every: 0         # >0: her N adımda pişmanlık ölçümü (yoğun oracle)
+  probe_batch: 2
+  final_test: true
+  resume: true

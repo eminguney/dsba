@@ -1,0 +1,47 @@
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional model.bandit.reward=grad train.seed=42 train.probe_every=500 run_name=rw_pathfinder_grad_pos_s42
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=grad train.seed=42 train.probe_every=500 run_name=rw_pathfinder_grad_sem_s42
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=mass train.seed=42 train.probe_every=500 run_name=rw_pathfinder_mass_sem_s42
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional model.bandit.reward=grad train.seed=42 train.probe_every=500 run_name=rw_listops_grad_pos_s42
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=grad train.seed=42 train.probe_every=500 run_name=rw_listops_grad_sem_s42
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=mass train.seed=42 train.probe_every=500 run_name=rw_listops_mass_sem_s42
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional model.bandit.reward=grad train.seed=43 train.probe_every=500 run_name=rw_pathfinder_grad_pos_s43
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=grad train.seed=43 train.probe_every=500 run_name=rw_pathfinder_grad_sem_s43
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=mass train.seed=43 train.probe_every=500 run_name=rw_pathfinder_mass_sem_s43
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional model.bandit.reward=grad train.seed=43 train.probe_every=500 run_name=rw_listops_grad_pos_s43
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=grad train.seed=43 train.probe_every=500 run_name=rw_listops_grad_sem_s43
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=semantic model.bandit.reward=mass train.seed=43 train.probe_every=500 run_name=rw_listops_mass_sem_s43
+configs/image.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_image_randhyb_s42
+configs/image.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_image_randhyb_s43
+configs/image.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_image_randhyb_s44
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=45 run_name=fin_listops_dsba_s45
+configs/listops.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_listops_randhyb_s45
+configs/listops.yaml model.pattern=local model.topk_blocks=6 train.seed=45 run_name=fin_listops_local6_s45
+configs/listops.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_listops_greedy6_s45
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=45 run_name=fin_pathfinder_dsba_s45
+configs/pathfinder.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_pathfinder_randhyb_s45
+configs/pathfinder.yaml model.pattern=local model.topk_blocks=6 train.seed=45 run_name=fin_pathfinder_local6_s45
+configs/pathfinder.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_pathfinder_greedy6_s45
+configs/text.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=45 run_name=fin_text_dsba_s45
+configs/text.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_text_randhyb_s45
+configs/text.yaml model.pattern=local model.topk_blocks=6 train.seed=45 run_name=fin_text_local6_s45
+configs/text.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_text_greedy6_s45
+configs/image.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=45 run_name=fin_image_dsba_s45
+configs/image.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_image_randhyb_s45
+configs/image.yaml model.pattern=local model.topk_blocks=6 train.seed=45 run_name=fin_image_local6_s45
+configs/image.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=45 run_name=fin_image_greedy6_s45
+configs/listops.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=46 run_name=fin_listops_dsba_s46
+configs/listops.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_listops_randhyb_s46
+configs/listops.yaml model.pattern=local model.topk_blocks=6 train.seed=46 run_name=fin_listops_local6_s46
+configs/listops.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_listops_greedy6_s46
+configs/pathfinder.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=46 run_name=fin_pathfinder_dsba_s46
+configs/pathfinder.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_pathfinder_randhyb_s46
+configs/pathfinder.yaml model.pattern=local model.topk_blocks=6 train.seed=46 run_name=fin_pathfinder_local6_s46
+configs/pathfinder.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_pathfinder_greedy6_s46
+configs/text.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=46 run_name=fin_text_dsba_s46
+configs/text.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_text_randhyb_s46
+configs/text.yaml model.pattern=local model.topk_blocks=6 train.seed=46 run_name=fin_text_local6_s46
+configs/text.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_text_greedy6_s46
+configs/image.yaml model.pattern=bandit model.topk_blocks=6 model.local_window=1 model.features=positional train.seed=46 run_name=fin_image_dsba_s46
+configs/image.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_image_randhyb_s46
+configs/image.yaml model.pattern=local model.topk_blocks=6 train.seed=46 run_name=fin_image_local6_s46
+configs/image.yaml model.pattern=greedy model.topk_blocks=6 model.local_window=1 train.seed=46 run_name=fin_image_greedy6_s46

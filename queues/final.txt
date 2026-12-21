@@ -1,0 +1,154 @@
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_listops_dsba_s42
+configs/listops.yaml model.pattern=local model.topk_blocks=6 train.seed=42 run_name=fin_listops_local6_s42
+configs/listops.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 run_name=fin_listops_strided6_s42
+configs/listops.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_listops_randhyb_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_pathfinder_dsba_s42
+configs/pathfinder.yaml model.pattern=local model.topk_blocks=6 train.seed=42 run_name=fin_pathfinder_local6_s42
+configs/pathfinder.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 run_name=fin_pathfinder_strided6_s42
+configs/pathfinder.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_pathfinder_randhyb_s42
+configs/text.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_text_dsba_s42
+configs/text.yaml model.pattern=local model.topk_blocks=6 train.seed=42 run_name=fin_text_local6_s42
+configs/text.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 run_name=fin_text_strided6_s42
+configs/text.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_text_randhyb_s42
+configs/retrieval.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 train.grad_accum=2 run_name=fin_retrieval_dsba_s42
+configs/retrieval.yaml model.pattern=local model.topk_blocks=6 train.seed=42 train.grad_accum=2 run_name=fin_retrieval_local6_s42
+configs/retrieval.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 train.grad_accum=2 run_name=fin_retrieval_strided6_s42
+configs/image.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_image_dsba_s42
+configs/image.yaml model.pattern=local model.topk_blocks=6 train.seed=42 run_name=fin_image_local6_s42
+configs/image.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 run_name=fin_image_strided6_s42
+configs/pathx.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=42 run_name=fin_pathx_dsba_s42
+configs/pathx.yaml model.pattern=local model.topk_blocks=6 train.seed=42 run_name=fin_pathx_local6_s42
+configs/pathx.yaml model.pattern=strided model.topk_blocks=6 train.seed=42 run_name=fin_pathx_strided6_s42
+configs/listops.yaml model.pattern=full train.seed=42 run_name=lra_listops_full_s42
+configs/listops.yaml model.pattern=routing train.seed=42 run_name=lra_listops_routing_s42
+configs/listops.yaml model.pattern=reformer train.seed=42 run_name=lra_listops_reformer_s42
+configs/pathfinder.yaml model.pattern=full train.seed=42 run_name=lra_pathfinder_full_s42
+configs/pathfinder.yaml model.pattern=routing train.seed=42 run_name=lra_pathfinder_routing_s42
+configs/pathfinder.yaml model.pattern=reformer train.seed=42 run_name=lra_pathfinder_reformer_s42
+configs/text.yaml model.pattern=full train.seed=42 run_name=lra_text_full_s42
+configs/text.yaml model.pattern=routing train.seed=42 run_name=lra_text_routing_s42
+configs/text.yaml model.pattern=reformer train.seed=42 train.grad_accum=4 run_name=lra_text_reformer_s42
+configs/retrieval.yaml model.pattern=full train.seed=42 train.grad_accum=2 run_name=lra_retrieval_full_s42
+configs/retrieval.yaml model.pattern=routing train.seed=42 train.grad_accum=2 run_name=lra_retrieval_routing_s42
+configs/retrieval.yaml model.pattern=reformer train.seed=42 train.grad_accum=4 run_name=lra_retrieval_reformer_s42
+configs/image.yaml model.pattern=full train.seed=42 run_name=lra_image_full_s42
+configs/image.yaml model.pattern=routing train.seed=42 run_name=lra_image_routing_s42
+configs/image.yaml model.pattern=reformer train.seed=42 run_name=lra_image_reformer_s42
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_listops_dsba_s43
+configs/listops.yaml model.pattern=local model.topk_blocks=6 train.seed=43 run_name=fin_listops_local6_s43
+configs/listops.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 run_name=fin_listops_strided6_s43
+configs/listops.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_listops_randhyb_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_pathfinder_dsba_s43
+configs/pathfinder.yaml model.pattern=local model.topk_blocks=6 train.seed=43 run_name=fin_pathfinder_local6_s43
+configs/pathfinder.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 run_name=fin_pathfinder_strided6_s43
+configs/pathfinder.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_pathfinder_randhyb_s43
+configs/text.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_text_dsba_s43
+configs/text.yaml model.pattern=local model.topk_blocks=6 train.seed=43 run_name=fin_text_local6_s43
+configs/text.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 run_name=fin_text_strided6_s43
+configs/text.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_text_randhyb_s43
+configs/retrieval.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 train.grad_accum=2 run_name=fin_retrieval_dsba_s43
+configs/retrieval.yaml model.pattern=local model.topk_blocks=6 train.seed=43 train.grad_accum=2 run_name=fin_retrieval_local6_s43
+configs/retrieval.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 train.grad_accum=2 run_name=fin_retrieval_strided6_s43
+configs/image.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_image_dsba_s43
+configs/image.yaml model.pattern=local model.topk_blocks=6 train.seed=43 run_name=fin_image_local6_s43
+configs/image.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 run_name=fin_image_strided6_s43
+configs/pathx.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=43 run_name=fin_pathx_dsba_s43
+configs/pathx.yaml model.pattern=local model.topk_blocks=6 train.seed=43 run_name=fin_pathx_local6_s43
+configs/pathx.yaml model.pattern=strided model.topk_blocks=6 train.seed=43 run_name=fin_pathx_strided6_s43
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_listops_dsba_s44
+configs/listops.yaml model.pattern=local model.topk_blocks=6 train.seed=44 run_name=fin_listops_local6_s44
+configs/listops.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 run_name=fin_listops_strided6_s44
+configs/listops.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_listops_randhyb_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_pathfinder_dsba_s44
+configs/pathfinder.yaml model.pattern=local model.topk_blocks=6 train.seed=44 run_name=fin_pathfinder_local6_s44
+configs/pathfinder.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 run_name=fin_pathfinder_strided6_s44
+configs/pathfinder.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_pathfinder_randhyb_s44
+configs/text.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_text_dsba_s44
+configs/text.yaml model.pattern=local model.topk_blocks=6 train.seed=44 run_name=fin_text_local6_s44
+configs/text.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 run_name=fin_text_strided6_s44
+configs/text.yaml model.pattern=random model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_text_randhyb_s44
+configs/retrieval.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 train.grad_accum=2 run_name=fin_retrieval_dsba_s44
+configs/retrieval.yaml model.pattern=local model.topk_blocks=6 train.seed=44 train.grad_accum=2 run_name=fin_retrieval_local6_s44
+configs/retrieval.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 train.grad_accum=2 run_name=fin_retrieval_strided6_s44
+configs/image.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_image_dsba_s44
+configs/image.yaml model.pattern=local model.topk_blocks=6 train.seed=44 run_name=fin_image_local6_s44
+configs/image.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 run_name=fin_image_strided6_s44
+configs/pathx.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 train.seed=44 run_name=fin_pathx_dsba_s44
+configs/pathx.yaml model.pattern=local model.topk_blocks=6 train.seed=44 run_name=fin_pathx_local6_s44
+configs/pathx.yaml model.pattern=strided model.topk_blocks=6 train.seed=44 run_name=fin_pathx_strided6_s44
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=42 train.probe_every=500 run_name=fin_listops_abl_nodyn_s42
+configs/listops.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_listops_abl_featfull_s42
+configs/listops.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_listops_abl_semantic_s42
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=42 train.probe_every=500 run_name=fin_listops_abl_nowin_s42
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=42 train.probe_every=500 run_name=fin_listops_abl_adaptgamma_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=42 train.probe_every=500 run_name=fin_pathfinder_abl_nodyn_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_pathfinder_abl_featfull_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=42 train.probe_every=500 run_name=fin_pathfinder_abl_semantic_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=42 train.probe_every=500 run_name=fin_pathfinder_abl_nowin_s42
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=42 train.probe_every=500 run_name=fin_pathfinder_abl_adaptgamma_s42
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=43 train.probe_every=500 run_name=fin_listops_abl_nodyn_s43
+configs/listops.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_listops_abl_featfull_s43
+configs/listops.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_listops_abl_semantic_s43
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=43 train.probe_every=500 run_name=fin_listops_abl_nowin_s43
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=43 train.probe_every=500 run_name=fin_listops_abl_adaptgamma_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=43 train.probe_every=500 run_name=fin_pathfinder_abl_nodyn_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_pathfinder_abl_featfull_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=43 train.probe_every=500 run_name=fin_pathfinder_abl_semantic_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=43 train.probe_every=500 run_name=fin_pathfinder_abl_nowin_s43
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=43 train.probe_every=500 run_name=fin_pathfinder_abl_adaptgamma_s43
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=44 train.probe_every=500 run_name=fin_listops_abl_nodyn_s44
+configs/listops.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_listops_abl_featfull_s44
+configs/listops.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_listops_abl_semantic_s44
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=44 train.probe_every=500 run_name=fin_listops_abl_nowin_s44
+configs/listops.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=44 train.probe_every=500 run_name=fin_listops_abl_adaptgamma_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma=1.0 train.seed=44 train.probe_every=500 run_name=fin_pathfinder_abl_nodyn_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=full model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_pathfinder_abl_featfull_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=semantic model.topk_blocks=6 model.local_window=1 train.seed=44 train.probe_every=500 run_name=fin_pathfinder_abl_semantic_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=0 train.seed=44 train.probe_every=500 run_name=fin_pathfinder_abl_nowin_s44
+configs/pathfinder.yaml model.pattern=bandit model.features=positional model.topk_blocks=6 model.local_window=1 model.bandit.gamma_mode=adaptive train.seed=44 train.probe_every=500 run_name=fin_pathfinder_abl_adaptgamma_s44
+configs/wikitext.yaml model.pattern=bandit model.features=positional model.topk_blocks=8 model.local_window=1 train.seed=42 run_name=fin_wt_dsba_s42
+configs/wikitext.yaml model.pattern=local model.topk_blocks=8 train.seed=42 run_name=fin_wt_local8_s42
+configs/wikitext.yaml model.pattern=full train.seed=42 run_name=fin_wt_full_s42
+configs/wikitext.yaml model.pattern=random model.topk_blocks=8 model.local_window=1 train.seed=42 run_name=fin_wt_randhyb_s42
+glue scripts/glue.py --task mrpc --pattern full --seed 42 --run_name glue_mrpc_full_s42
+glue scripts/glue.py --task mrpc --pattern bandit --seed 42 --run_name glue_mrpc_bandit_s42
+glue scripts/glue.py --task mrpc --pattern local --seed 42 --run_name glue_mrpc_local_s42
+glue scripts/glue.py --task sst2 --pattern full --seed 42 --run_name glue_sst2_full_s42
+glue scripts/glue.py --task sst2 --pattern bandit --seed 42 --run_name glue_sst2_bandit_s42
+glue scripts/glue.py --task sst2 --pattern local --seed 42 --run_name glue_sst2_local_s42
+glue scripts/glue.py --task mnli --pattern full --seed 42 --epochs 1 --run_name glue_mnli_full_s42
+glue scripts/glue.py --task mnli --pattern bandit --seed 42 --epochs 1 --run_name glue_mnli_bandit_s42
+glue scripts/glue.py --task mnli --pattern local --seed 42 --epochs 1 --run_name glue_mnli_local_s42
+glue scripts/glue.py --task qqp --pattern full --seed 42 --epochs 1 --run_name glue_qqp_full_s42
+glue scripts/glue.py --task qqp --pattern bandit --seed 42 --epochs 1 --run_name glue_qqp_bandit_s42
+glue scripts/glue.py --task qqp --pattern local --seed 42 --epochs 1 --run_name glue_qqp_local_s42
+configs/listops.yaml model.pattern=full train.seed=43 run_name=lra_listops_full_s43
+configs/listops.yaml model.pattern=routing train.seed=43 run_name=lra_listops_routing_s43
+configs/listops.yaml model.pattern=reformer train.seed=43 run_name=lra_listops_reformer_s43
+configs/pathfinder.yaml model.pattern=full train.seed=43 run_name=lra_pathfinder_full_s43
+configs/pathfinder.yaml model.pattern=routing train.seed=43 run_name=lra_pathfinder_routing_s43
+configs/pathfinder.yaml model.pattern=reformer train.seed=43 run_name=lra_pathfinder_reformer_s43
+configs/text.yaml model.pattern=full train.seed=43 run_name=lra_text_full_s43
+configs/text.yaml model.pattern=routing train.seed=43 run_name=lra_text_routing_s43
+configs/text.yaml model.pattern=reformer train.seed=43 train.grad_accum=4 run_name=lra_text_reformer_s43
+configs/retrieval.yaml model.pattern=full train.seed=43 train.grad_accum=2 run_name=lra_retrieval_full_s43
+configs/retrieval.yaml model.pattern=routing train.seed=43 train.grad_accum=2 run_name=lra_retrieval_routing_s43
+configs/retrieval.yaml model.pattern=reformer train.seed=43 train.grad_accum=4 run_name=lra_retrieval_reformer_s43
+configs/image.yaml model.pattern=full train.seed=43 run_name=lra_image_full_s43
+configs/image.yaml model.pattern=routing train.seed=43 run_name=lra_image_routing_s43
+configs/image.yaml model.pattern=reformer train.seed=43 run_name=lra_image_reformer_s43
+configs/listops.yaml model.pattern=full train.seed=44 run_name=lra_listops_full_s44
+configs/listops.yaml model.pattern=routing train.seed=44 run_name=lra_listops_routing_s44
+configs/listops.yaml model.pattern=reformer train.seed=44 run_name=lra_listops_reformer_s44
+configs/pathfinder.yaml model.pattern=full train.seed=44 run_name=lra_pathfinder_full_s44
+configs/pathfinder.yaml model.pattern=routing train.seed=44 run_name=lra_pathfinder_routing_s44
+configs/pathfinder.yaml model.pattern=reformer train.seed=44 run_name=lra_pathfinder_reformer_s44
+configs/text.yaml model.pattern=full train.seed=44 run_name=lra_text_full_s44
+configs/text.yaml model.pattern=routing train.seed=44 run_name=lra_text_routing_s44
+configs/text.yaml model.pattern=reformer train.seed=44 train.grad_accum=4 run_name=lra_text_reformer_s44
+configs/retrieval.yaml model.pattern=full train.seed=44 train.grad_accum=2 run_name=lra_retrieval_full_s44
+configs/retrieval.yaml model.pattern=routing train.seed=44 train.grad_accum=2 run_name=lra_retrieval_routing_s44
+configs/retrieval.yaml model.pattern=reformer train.seed=44 train.grad_accum=4 run_name=lra_retrieval_reformer_s44
+configs/image.yaml model.pattern=full train.seed=44 run_name=lra_image_full_s44
+configs/image.yaml model.pattern=routing train.seed=44 run_name=lra_image_routing_s44
+configs/image.yaml model.pattern=reformer train.seed=44 run_name=lra_image_reformer_s44

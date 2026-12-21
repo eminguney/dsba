@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Dynamic Sparse Bandit-Attention (DSBA): code"
+type: software
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+authors:
+  - family-names: "Erden"
+    given-names: "Caner"
+    orcid: "https://orcid.org/0000-0002-7311-862X"
+    affiliation: "Sakarya University of Applied Sciences"
+  - family-names: "Güney"
+    given-names: "Emin"
+    orcid: "https://orcid.org/0000-0003-0098-9018"
+    affiliation: "Sakarya University of Applied Sciences"
+abstract: "PyTorch implementation of DSBA, which optimizes Transformer self-attention with online bandit algorithms (block-sparse bandit attention, GPU LinUCB), with training scripts, configs and experiment results."
+keywords:
+  - transformer
+  - sparse attention
+  - contextual bandit
+  - LinUCB
+  - long range arena
